@@ -1,0 +1,37 @@
+
+Ex00:
+
+burada argumanlarda string alip char int float ve double yazdiracak bir fonksiyon yazmamiz lazim.
+bunun bazi kisitlamalari var. mesela -inff, +inff ve nanf ve bunlarin sonunda bir f eksik halleri.
+ - bunlarin ne oldugunu ogren.
+non displayable karakterleri yazdirmak yerine "Non displayable" print yapmamiz lazim o char icin.
+
+
+
+
+simdi anladigim kadariyla method denilen sey
+sadece bildigin fonksiyon. static method ise
+class'in init edilmesine gerek kalmadan
+kullanabilecegimiz bir sey. blueprint tarzinda
+bi olay yani. class'imiz init yapilmasa bile
+class'in ogelerini kullanmadigi icin
+classname::methodFunction(); deyip kullanabiliriz
+
+ama method denilen seyler icin once bi init yapip
+
+classname myClass;
+myClass.method();
+
+boyle kullanmamiz lazim.
+
+static method'un kullanim alanlarindan biri
+her fonksiyonda bi class yaratmamiza gerek kalmamasi
+cunku class'i yaratmadan da o fonksiyonu
+kullanabiliyoruz.
+
+method'un baska aciklamasi da su:
+bir objenin (class mesela) yapmayi bildigi
+bir aksiyon. yani literally bir class'in
+icindeki fonksiyon oluyor method.
+
+
